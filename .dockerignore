@@ -1,0 +1,4 @@
+# filepath: /Volumes/externo/Projetos/go-api/my-first-go-api/.dockerignore
+Dockerfile
+.git
+.vscode
