@@ -1,6 +1,6 @@
 # My First Go API
 
-This project is a simple API built with Go, demonstrating how to create a RESTful service. It includes basic functionalities such as handling GET and POST requests.
+This project is a simple API built with Go, demonstrating how to create a RESTful service. It now provides a full CRUD for users, including an endpoint to list all users.
 
 ## Project Structure
 
@@ -10,11 +10,11 @@ my-first-go-api
 │   └── main.go          # Entry point of the application
 ├── internal
 │   ├── handlers
-│   │   └── handler.go   # HTTP request handlers
+│   │   └── user_handler.go   # HTTP request handlers
 │   ├── models
 │   │   └── model.go     # Data structures
 │   └── services
-│       └── service.go   # Business logic and data manipulation
+│       └── service.go   # Business logic and data manipulation for users
 ├── go.mod                # Module definition
 ├── go.sum                # Dependency checksums
 └── README.md             # Project documentation
