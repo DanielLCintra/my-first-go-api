@@ -43,26 +43,6 @@ my-first-go-api
    docker-compose up
    ```
 
-## Usage Examples
-
-- **GET Request:**
-  To retrieve a user, send a GET request to:
-  ```
-  GET /users/{id}
-  ```
-
-- **POST Request:**
-  To create a new product, send a POST request to:
-  ```
-  POST /products
-  Content-Type: application/json
-
-  {
-      "name": "Product Name",
-      "price": 99.99
-  }
-  ```
-
 ## Contributing
 
 Feel free to submit issues or pull requests to improve the project!
